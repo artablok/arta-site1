@@ -19,3 +19,11 @@
 .art-caption{display:none}
 .pts-art img{width:100px;height:100px;object-fit:contain}
 @media(max-width:720px){.brand>img{width:40px;height:40px}.hero-logo{width:min(76%,300px);max-height:240px}}
+
+/* Brand artwork corrections */
+.hero-art{overflow:hidden}
+.hero-logo{width:min(68%,360px);max-height:330px;object-fit:contain;filter:drop-shadow(0 16px 24px rgba(37,94,152,.14))}
+.art-caption{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:8px;letter-spacing:.14em;color:#627c99;font-weight:800;z-index:4}
+.brand>img{width:48px;height:48px;object-fit:contain}
+.paper-object .front-sheet img{width:88px;height:88px;object-fit:contain}
+@media(max-width:720px){.hero-logo{width:min(62%,280px);max-height:260px}.art-caption{bottom:5px;font-size:7px;gap:10px}}
