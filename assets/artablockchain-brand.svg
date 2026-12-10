@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">ArtaBlockchain brand mark</title><desc id="desc">Original-inspired interlocking triangular ArtaBlockchain symbol in cyan, blue, violet, magenta and gold.</desc>
+<defs>
+ <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d6f5"/><stop offset=".55" stop-color="#2475e8"/><stop offset="1" stop-color="#4d36a8"/></linearGradient>
+ <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd64a"/><stop offset=".6" stop-color="#ff9b27"/><stop offset="1" stop-color="#e75a35"/></linearGradient>
+ <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e84bd1"/><stop offset="1" stop-color="#733bd2"/></linearGradient>
+</defs>
+<g transform="translate(125 20)">
+ <path d="M190 0 40 245h90L250 48 190 0Z" fill="url(#a)"/>
+ <path d="m190 0 165 245h-92L190 90l-42 68-50-1L190 0Z" fill="url(#b)"/>
+ <path d="m190 95 78 125h-66l-36-57-40 63H58l90-142 42 11Z" fill="url(#c)"/>
+ <path d="M190 0 40 245h90L250 48M190 0l165 245h-92L190 90" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="5"/>
+ <path d="M0 270h365" stroke="#5a779b" stroke-opacity=".3" stroke-width="2"/>
+ <g fill="#36c8f1"><circle cx="18" cy="228" r="8"/><circle cx="64" cy="184" r="6"/><circle cx="116" cy="132" r="6"/></g>
+ <g fill="#ffb33f"><circle cx="382" cy="228" r="8"/><circle cx="335" cy="184" r="6"/><circle cx="284" cy="132" r="6"/></g>
+</g>
+<text x="320" y="350" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-2" fill="#152b49">Arta<tspan fill="#287bd0">Blockchain</tspan></text>
+</svg>
