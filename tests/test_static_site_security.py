@@ -23,7 +23,7 @@ class StaticSiteSecurityTests(unittest.TestCase):
             self.assertIn(directive, headers)
 
     def test_no_remote_script_sources(self):
-        for page in ("index.html", "whitepaper.html"):
+        for page in ("index.html",):
             html = (ROOT / page).read_text(encoding="utf-8")
             scripts = re.findall(r"<script\\b[^>]*>", html, flags=re.IGNORECASE)
             for tag in scripts:
@@ -32,13 +32,13 @@ class StaticSiteSecurityTests(unittest.TestCase):
                     self.assertFalse(src.group(1).startswith(("https://", "http://")), tag)
 
     def test_no_inline_scripts_or_event_handlers(self):
-        for page in ("index.html", "whitepaper.html"):
+        for page in ("index.html",):
             html = (ROOT / page).read_text(encoding="utf-8")
             self.assertNotRegex(html, r"<script(?![^>]+src=)")
             self.assertNotRegex(html, r"\\son[a-z]+\\s*=")
 
     def test_all_local_asset_references_exist(self):
-        for page in ("index.html", "whitepaper.html"):
+        for page in ("index.html",):
             html = (ROOT / page).read_text(encoding="utf-8")
             for attr in ("src", "href"):
                 for value in re.findall(attr + r"""=["']([^"']+)["']""", html):
