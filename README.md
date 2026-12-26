@@ -10,7 +10,6 @@ English-only, light institutional design using the official ArtaBlockchain multi
 - Products: Arta Security, Security Scanner, Security Bot, PTS Wallet Core and PTS Renaissance
 - Arta Security platform: https://security.artablockchain.in/
 - Arta Security Telegram bot: https://t.me/ArtaSecurityScannerBot
-- Whitepaper reference page
 - Official contact channels
 
 ## Intentionally excluded
@@ -28,7 +27,6 @@ Open http://127.0.0.1:8080/.
 - index.html — homepage
 - styles.css — responsive design system
 - app.js — accessible mobile navigation
-- whitepaper.html — retained foundational whitepaper reference
 
 ## Brand assets
 Logo files are referenced from the official public brand-assets repository: https://github.com/artablok/arta-assets.
@@ -37,7 +35,7 @@ Logo files are referenced from the official public brand-assets repository: http
 This branch is for review. A merged PR does not deploy the site by itself. Production replacement of artablockchain.in requires a separately approved deployment, verified backup, staging review, link checks and rollback plan.
 
 ## Content accuracy
-Product descriptions are intentionally cautious. Planned or partially available capabilities must not be presented as fully released. Historical whitepaper tokenomics/governance parameters are marked as historical and require current verification before being represented as active policy.
+Product descriptions are intentionally cautious. Planned or partially available capabilities must not be presented as fully released. Removed from the public site on 2026-12-25 per the approved public-portfolio cleanup: historical whitepaper and tokenomics material is preserved in private company archives and in git history.
 
 ## Official contacts
 - Email: support@artablockchain.in
