@@ -29,7 +29,7 @@ Open http://127.0.0.1:8080/.
 - app.js — accessible mobile navigation
 
 ## Brand assets
-Logo files are referenced from the official public brand-assets repository: https://github.com/artablok/arta-assets.
+Logo files are referenced from the official public brand-assets repository: the company brand assets (pending archival decision).
 
 ## Deployment
 This branch is for review. A merged PR does not deploy the site by itself. Production replacement of artablockchain.in requires a separately approved deployment, verified backup, staging review, link checks and rollback plan.
